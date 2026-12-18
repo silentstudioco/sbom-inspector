@@ -1,0 +1,16 @@
+{
+  "builtAt": "2026-12-18T09:14:34.803Z",
+  "name": "auto-sbom-inspector",
+  "brand": "Silent Software",
+  "siteUrl": "https://silentstudioco.github.io/sbom-inspector",
+  "disclaimer": "SBOM Review Artifact (Source-Derived Metadata Only - Not Legal or Security Certification)",
+  "pages": [
+    "/",
+    "/cyclonedx-to-excel/",
+    "/spdx-to-xlsx/",
+    "/sbom-diff-viewer/",
+    "/sbom-to-excel-private/",
+    "/merge-multiple-sbom-files/",
+    "/nis2-cra-sbom-procurement-review/"
+  ]
+}
